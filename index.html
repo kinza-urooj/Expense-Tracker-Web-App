@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script src="https://kit.fontawesome.com/4d5b6b2c1a.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+
+<div class="container">
+
+    <header>
+
+        <div class="logo">
+
+            <i class="fas fa-wallet"></i>
+
+            <h1>Expense Tracker</h1>
+
+        </div>
+
+        <button id="themeBtn">
+            🌙
+        </button>
+
+    </header>
+
+
+    <section class="card">
+
+        <h2>Add New Expense</h2>
+
+        <div class="input-group">
+
+            <input
+            type="text"
+            id="title"
+            placeholder="Expense Title">
+
+            <input
+            type="number"
+            id="amount"
+            placeholder="Amount">
+
+        </div>
+
+        <div class="input-group">
+
+            <select id="category">
+
+                <option value="">Select Category</option>
+
+                <option>Food</option>
+
+                <option>Shopping</option>
+
+                <option>Transport</option>
+
+                <option>Entertainment</option>
+
+                <option>Education</option>
+
+                <option>Bills</option>
+
+                <option>Health</option>
+
+                <option>Travel</option>
+
+                <option>Other</option>
+
+            </select>
+
+            <input
+            type="date"
+            id="date">
+
+        </div>
+
+        <textarea
+        id="note"
+        rows="4"
+        placeholder="Description"></textarea>
+
+        <button id="addBtn">
+
+            <i class="fas fa-plus"></i>
+
+            Add Expense
+
+        </button>
+
+    </section>
+
+
+
+    <section class="summary">
+
+        <div class="box">
+
+            <h3>Total Expenses</h3>
+
+            <h2 id="total">$0</h2>
+
+        </div>
+
+        <div class="box">
+
+            <h3>Total Entries</h3>
+
+            <h2 id="count">0</h2>
+
+        </div>
+
+    </section>
+
+
+
+    <section class="searchBox">
+
+        <input
+        type="text"
+        id="search"
+        placeholder="Search Expenses...">
+
+    </section>
+
+
+
+    <section class="table-card">
+
+        <table>
+
+            <thead>
+
+                <tr>
+
+                    <th>Title</th>
+
+                    <th>Amount</th>
+
+                    <th>Category</th>
+
+                    <th>Date</th>
+
+                    <th>Note</th>
+
+                    <th>Action</th>
+
+                </tr>
+
+            </thead>
+
+            <tbody id="expenseList">
+
+            </tbody>
+
+        </table>
+
+    </section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
